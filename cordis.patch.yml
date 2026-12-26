@@ -1,0 +1,3 @@
+- insert:
+    - id: obsidian-anuppuccin-theme
+      name: '@local/dsh-theme-obsidian'
