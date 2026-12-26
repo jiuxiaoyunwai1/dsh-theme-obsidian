@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Obsidian AnuPpuccin theme",
+    "description": "Restyles the Harness web interface with the Obsidian AnuPpuccin palette, tinted folder cards, outlined 对话 / 轨迹 tabs and 16px workspace labels. Dark mode is Catppuccin Mocha; Light can be switched between Atom Light and Solarized Light in Settings → General → Preferences → Light palette. Interface zoom (75–150%, 5% steps, reset to 100%) is adjustable in the same settings area, with splitter handles aligned to the card gutters at any zoom. Workspace layout variant Cards gives the sidebar, centre content and right sidebar their own rounded cards on a crust gutter; the right card is painted only while the sidebar is open. v1.4.4 adds macOS (darwin) opaque-card overrides and ships as a shareable bundle. Dark is the initial default when the preference is System; the plugin does not change conversations or other plugins. Turn it off to restore the default palette and typography."
+  }
+}
