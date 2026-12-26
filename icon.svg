@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="obsidianMoonGradient" x1="8" y1="4" x2="28" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f5e0dc"/>
+      <stop offset="0.55" stop-color="#cba6f7"/>
+      <stop offset="1" stop-color="#89b4fa"/>
+    </linearGradient>
+    <mask id="obsidianMoonCutout">
+      <rect width="36" height="36" fill="#fff"/>
+      <circle cx="23.5" cy="13.5" r="9.5" fill="#000"/>
+    </mask>
+  </defs>
+  <g mask="url(#obsidianMoonCutout)">
+    <circle cx="17" cy="18" r="13" fill="url(#obsidianMoonGradient)"/>
+  </g>
+  <circle cx="27.5" cy="8.5" r="1.6" fill="#f5e0dc"/>
+  <circle cx="30" cy="25" r="1.1" fill="#89b4fa"/>
+</svg>
