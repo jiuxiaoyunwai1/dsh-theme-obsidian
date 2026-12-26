@@ -1,0 +1,38 @@
+{
+  "name": "@local/dsh-theme-obsidian",
+  "version": "1.4.4",
+  "private": true,
+  "description": "AnuPpuccin / Catppuccin colour theme for the DeepSeek Harness web UI, based on the local Obsidian vault's appearance.",
+  "homepage": "https://github.com/jiuxiaoyunwai1/dsh-theme-obsidian#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jiuxiaoyunwai1/dsh-theme-obsidian.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jiuxiaoyunwai1/dsh-theme-obsidian/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
